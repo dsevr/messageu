@@ -1,6 +1,5 @@
-# MessageU
-
-MessageU is a secure client–server messaging system developed as part of an advanced defensive programming course.
+# messageu
+Encrypted Messaging System, built in C++17 (client) and Python (server), featuring concurrent client handling, a custom TCP binary protocol, hybrid RSA/AES key exchange, and SQLite-backed persistence.
 
 ## Overview
 - **Client:** C++ (Visual Studio 2019, Windows)  
@@ -50,7 +49,7 @@ cl /EHsc /MD /std:c++17 /Fe:MessageUClient.exe *.cpp /I . ^
 > Requires [Crypto++](https://www.cryptopp.com/) installed via vcpkg:  
 > `vcpkg install cryptopp:x64-windows`
 
-## ▶️ Run
+## Run
 ```cmd
 MessageUClient.exe
 ```
