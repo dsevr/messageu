@@ -72,7 +72,3 @@ MessageU client at your service.
 - Improve protocol versioning and error reporting.  
 - Extend client interface with message history and file attachments.  
 - Add automated integration and encryption tests.  
-
----
-
-*This project was created for academic purposes, demonstrating secure communication design, encryption integration, and defensive coding practices.*
